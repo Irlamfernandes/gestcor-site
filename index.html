@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GestCor · Vendas, estoque e caderneta num lugar só</title>
+<meta name="description" content="Sistema para pequenos comércios: venda em segundos, fiado com vencimento, cobrança pelo WhatsApp, estoque e resultado do mês. Teste grátis por 30 dias.">
+<meta name="theme-color" content="#0f766e">
+<link rel="icon" type="image/svg+xml" href="img/logo.svg">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://gestcor-site.vercel.app/">
+<meta property="og:title" content="GestCor · Vendas, estoque e caderneta num lugar só">
+<meta property="og:description" content="Venda no balcão e no fiado, cobre pelo WhatsApp e saiba quanto sobrou no mês. Teste grátis por 30 dias.">
+<meta property="og:image" content="https://gestcor-site.vercel.app/img/compartilhar.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fontes/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fontes/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <div class="largura topo-dentro">
+    <a class="marca" href="#inicio" aria-label="GestCor, início da página"><img src="img/logo.svg" alt="" width="36" height="36"><span>GestCor</span></a>
+    <nav aria-label="Seções da página">
+      <a href="#funcionalidades">Funcionalidades</a>
+      <a href="#precos">Preços</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <a class="botao botao-pequeno botao-contorno" href="https://projeto-saas-44z9.onrender.com/login/">Entrar</a>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <section class="abertura" id="inicio">
+    <div class="largura abertura-dentro">
+      <div class="abertura-texto">
+        <p class="selo">Para mercadinhos, padarias, lojas e quem vende fiado</p>
+        <h1>Vendas, estoque e caderneta <span class="sublinhado">num lugar só</span>.</h1>
+        <p class="abertura-sub">Venda em segundos, anote o fiado com data para pagar, cobre pelo WhatsApp com um toque e saiba quanto sobrou no mês. Do celular ou do computador.</p>
+        <div class="acoes">
+          <a class="botao botao-destaque" href="https://wa.me/5524992248899?text=Ol%C3%A1!%20Quero%20testar%20o%20GestCor%20gr%C3%A1tis%20por%2030%20dias.">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-whatsapp"/></svg>Testar grátis por 30 dias
+          </a>
+          <a class="botao botao-claro" href="#funcionalidades">Ver como funciona</a>
+        </div>
+        <ul class="garantias" aria-label="Vantagens">
+          <li>Sem instalar nada</li>
+          <li>Sem cartão para testar</li>
+          <li>Suporte pelo WhatsApp</li>
+        </ul>
+      </div>
+      <div class="abertura-imagens" aria-hidden="true">
+        <img class="tela-pc" src="img/pc-inicio.webp" alt="" width="1600" height="1000" fetchpriority="high">
+        <div class="celular celular-flutuante"><img src="img/cel-inicio.webp" alt="" width="640" height="1385"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dores largura" aria-labelledby="t-dores">
+    <h2 id="t-dores">Chega de caderno, calculadora e “depois eu vejo”</h2>
+    <ul class="dores-lista">
+      <li><strong>Fiado no caderno</strong> que ninguém lembra quanto é nem quando vence.</li>
+      <li><strong>Cobrar dá vergonha</strong> e ocupa o dia procurando contato e fazendo conta.</li>
+      <li><strong>Estoque no olho</strong> e o produto acaba justo quando o cliente pede.</li>
+      <li><strong>Fim do mês no escuro</strong> Vendeu bem, mas sobrou dinheiro?</li>
+    </ul>
+  </section>
+
+  <section class="funcionalidades" id="funcionalidades" aria-labelledby="t-func">
+    <div class="largura">
+      <p class="selo selo-claro">O que o GestCor faz</p>
+      <h2 id="t-func">Tudo o que a sua loja precisa no dia a dia</h2>
+
+      <article class="recurso">
+        <div class="recurso-texto">
+          <h3>Venda no balcão em segundos</h3>
+          <p>Busque o produto pelo nome ou pelo código, ajuste a quantidade e finalize. O total aparece na hora, com desconto por item se quiser, e o estoque baixa sozinho.</p>
+          <ul class="itens">
+            <li>Dinheiro, Pix, débito ou crédito</li>
+            <li>Produtos por quilo, litro ou unidade</li>
+            <li>Comprovante na impressora térmica (58 ou 80 mm)</li>
+          </ul>
+        </div>
+        <div class="celular"><img src="img/cel-venda.webp" alt="Tela de nova venda com leite, pão francês e café no carrinho" width="640" height="1385" loading="lazy"></div>
+      </article>
+
+      <article class="recurso recurso-invertido">
+        <div class="recurso-texto">
+          <h3>Fiado organizado, com data para pagar</h3>
+          <p>Escolha o cliente, combine quando ele vai pagar e, se quiser, divida em parcelas. Tudo fica na caderneta dele, com o que comprou, o que pagou e quanto falta.</p>
+          <ul class="itens">
+            <li>Vencimento em 7, 15 ou 30 dias, ou na data que combinar</li>
+            <li>Parcelas: 2, 3 ou mais vezes</li>
+            <li>Extrato do cliente em PDF</li>
+          </ul>
+        </div>
+        <div class="celular"><img src="img/cel-fiado.webp" alt="Venda no fiado com vencimento em 15 dias e parcelamento" width="640" height="1385" loading="lazy"></div>
+      </article>
+
+      <article class="recurso">
+        <div class="recurso-texto">
+          <h3>Cobrança pelo WhatsApp, sem constrangimento</h3>
+          <p>O Início mostra quem está atrasado e quem vence hoje. A mensagem já vem escrita, educada e com cada compra. Um toque e ela vai pelo WhatsApp, ou cobre todos em sequência.</p>
+          <ul class="itens">
+            <li>Atrasados, vencendo hoje e nos próximos 7 dias</li>
+            <li>Mensagem pronta com as compras e o total</li>
+            <li>“Cobrar todos”: um por um, envia ou pula</li>
+          </ul>
+        </div>
+        <div class="celular"><img src="img/cel-cobrancas.webp" alt="Lista de cobranças com a mensagem de lembrete pronta para enviar" width="640" height="1385" loading="lazy"></div>
+      </article>
+
+      <article class="recurso recurso-invertido">
+        <div class="recurso-texto">
+          <h3>Receber e acompanhar a caderneta</h3>
+          <p>O cliente veio pagar? Abra a caderneta, digite o valor e pronto: o saldo é atualizado na hora. Errou o valor? Dá para corrigir, e tudo fica registrado.</p>
+          <ul class="itens">
+            <li>Histórico completo de compras e pagamentos</li>
+            <li>Resumo da caderneta pelo WhatsApp</li>
+            <li>Quem fez cada alteração, e quando</li>
+          </ul>
+        </div>
+        <div class="celular"><img src="img/cel-caderneta.webp" alt="Caderneta de uma cliente com o saldo em aberto e o registro de pagamento" width="640" height="1385" loading="lazy"></div>
+      </article>
+
+      <article class="recurso">
+        <div class="recurso-texto">
+          <h3>Estoque sob controle</h3>
+          <p>Cadastre com foto, preço de custo e de venda, ou deixe o sistema calcular o preço pelo lucro que você quer. Aviso de estoque baixo antes de faltar.</p>
+          <ul class="itens">
+            <li>Variações: sabores, cores e tamanhos, cada um com seu estoque</li>
+            <li>Compras de mercadoria somam no estoque e atualizam o custo</li>
+            <li>Perdas (venceu, quebrou) baixam do estoque</li>
+          </ul>
+        </div>
+        <div class="celular"><img src="img/cel-produtos.webp" alt="Lista de produtos com preço, estoque e aviso de estoque baixo" width="640" height="1385" loading="lazy"></div>
+      </article>
+
+      <article class="recurso recurso-invertido">
+        <div class="recurso-texto">
+          <h3>Saiba quanto sobrou no mês</h3>
+          <p>Lance o aluguel, a luz e as outras despesas. O GestCor faz a conta: vendas menos o custo do que foi vendido, as despesas e as perdas. Sem planilha.</p>
+          <ul class="itens">
+            <li>Resultado do mês, sempre atualizado</li>
+            <li>Despesas, compras e perdas num lugar só</li>
+          </ul>
+        </div>
+        <div class="celular"><img src="img/cel-resultado.webp" alt="Resultado do mês: vendas, custo, despesas, perdas e quanto sobrou" width="640" height="1385" loading="lazy"></div>
+      </article>
+
+      <article class="recurso recurso-largo">
+        <div class="recurso-texto">
+          <h3>Relatórios que ajudam a decidir</h3>
+          <p>Faturamento por dia e por mês, melhores dias e horários, produtos que mais vendem e mais dão lucro, curva ABC, produtos parados e quem mais deve. Em PDF ou Excel para o contador.</p>
+        </div>
+        <img class="tela-pc" src="img/pc-relatorio.webp" alt="Relatório de vendas com gráfico de faturamento por dia e mapa de horários" width="1600" height="1000" loading="lazy">
+      </article>
+
+      <ul class="extras" aria-label="E também">
+        <li><strong>Funciona no celular e no computador</strong>, direto no navegador</li>
+        <li><strong>Backup automático</strong> dos dados da loja</li>
+        <li><strong>Seus dados são seus</strong>: baixe tudo em planilhas quando quiser</li>
+        <li><strong>Tema claro ou escuro</strong> e a marca da sua loja</li>
+        <li><strong>Ajuda em cada tela</strong> e suporte pelo WhatsApp</li>
+        <li><strong>De acordo com a LGPD</strong>, com termos e privacidade claros</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="precos largura" id="precos" aria-labelledby="t-precos">
+    <p class="selo">Preços</p>
+    <h2 id="t-precos">Comece grátis. Depois, a partir de R$ 1,83 por dia.</h2>
+    <p class="precos-sub">30 dias grátis para testar com a sua loja, sem cartão. Depois, escolha o plano e pague por Pix.</p>
+    <div class="planos">
+      <article class="plano">
+        <h3>90 dias</h3>
+        <p class="plano-mensal"><span class="moeda">R$</span>64,99<span class="por">/mês</span></p>
+        <p class="plano-total">R$ 194,97 a cada 3 meses</p>
+        <a class="botao botao-contorno" href="https://wa.me/5524992248899?text=Ol%C3%A1!%20Quero%20o%20GestCor%20no%20plano%20de%2090%20dias.">Quero este</a>
+      </article>
+      <article class="plano plano-melhor">
+        <p class="plano-etiqueta">Mais econômico</p>
+        <h3>12 meses</h3>
+        <p class="plano-mensal"><span class="moeda">R$</span>54,99<span class="por">/mês</span></p>
+        <p class="plano-total">R$ 659,88 por ano · R$ 120 a menos que no de 90 dias</p>
+        <a class="botao botao-destaque" href="https://wa.me/5524992248899?text=Ol%C3%A1!%20Quero%20o%20GestCor%20no%20plano%20de%2012%20meses.">Quero este</a>
+      </article>
+    </div>
+    <p class="precos-nota">Todas as funcionalidades em todos os planos. A renovação é feita no próprio sistema, por Pix, e confirma na hora.</p>
+  </section>
+
+  <section class="duvidas largura" id="duvidas" aria-labelledby="t-duvidas">
+    <h2 id="t-duvidas">Dúvidas frequentes</h2>
+    <details><summary>Preciso instalar alguma coisa?</summary><p>Não. O GestCor abre no navegador do celular ou do computador. No celular, dá para adicionar à tela inicial e usar como um aplicativo.</p></details>
+    <details><summary>Como funciona o teste grátis?</summary><p>Fale com a gente pelo WhatsApp e liberamos o acesso da sua loja por 30 dias, sem cartão. Se gostar, escolhe um plano; se não, não paga nada.</p></details>
+    <details><summary>Meus dados ficam seguros?</summary><p>Sim. Cada loja só vê os próprios dados, o acesso é com senha, a conexão é protegida (HTTPS) e há backup automático. Você pode baixar todos os dados da loja em planilhas quando quiser.</p></details>
+    <details><summary>O GestCor emite nota fiscal?</summary><p>Não. O comprovante impresso é para o cliente conferir a compra e vem marcado como “não é documento fiscal”. Se a sua loja precisa emitir nota, ela continua sendo emitida pelo sistema que você já usa para isso.</p></details>
+    <details><summary>Precisa de internet?</summary><p>Sim. O GestCor funciona pela internet, no celular ou no computador. Os dados ficam guardados com segurança, e não se perdem se o aparelho quebrar.</p></details>
+    <details><summary>Como pago o plano?</summary><p>Por Pix, dentro do próprio sistema. O pagamento é confirmado na hora e o novo vencimento aparece em seguida.</p></details>
+    <details><summary>Tenho dúvidas. Como falo com vocês?</summary><p>Pelo WhatsApp <a href="https://wa.me/5524992248899">(24) 99224-8899</a> ou no Instagram <a href="https://www.instagram.com/corsarioscode">@corsarioscode</a>.</p></details>
+  </section>
+
+  <section class="chamada" aria-labelledby="t-chamada">
+    <div class="largura chamada-dentro">
+      <img src="img/logo.svg" alt="" width="84" height="84">
+      <h2 id="t-chamada">E muito mais na <span class="sublinhado">palma da sua mão!</span></h2>
+      <p>Teste o GestCor na sua loja por 30 dias, sem compromisso.</p>
+      <a class="botao botao-destaque botao-grande" href="https://wa.me/5524992248899?text=Ol%C3%A1!%20Quero%20testar%20o%20GestCor%20gr%C3%A1tis%20por%2030%20dias.">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-whatsapp"/></svg>Falar no WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <section class="como-foi-feito largura" aria-labelledby="t-feito">
+    <h2 id="t-feito">Como foi feito</h2>
+    <p>O GestCor é um sistema web multi-loja desenvolvido pela CorsariosCode: Python e Django no servidor, banco PostgreSQL e telas que se adaptam ao celular e ao computador.</p>
+    <ul class="itens itens-colunas">
+      <li>Testes automáticos com 100% de cobertura do código</li>
+      <li>Testes de ponta a ponta no Chromium, no Firefox e no WebKit (o motor do Safari)</li>
+      <li>Acessibilidade verificada (WCAG 2.1 AA), nos temas claro e escuro</li>
+      <li>Varredura de segurança (OWASP ZAP) e backups criptografados</li>
+      <li>Requisitos, regras e casos de teste documentados e versionados</li>
+      <li>Cada loja isolada das outras, conforme a LGPD</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div class="largura rodape-dentro">
+    <div class="rodape-marca">
+      <img src="img/corsarioscode-emblema.webp" alt="" width="44" height="44">
+      <p><strong>CorsariosCode</strong><br>Desenvolvimento de software</p>
+    </div>
+    <nav aria-label="Contato e links">
+      <a href="https://wa.me/5524992248899"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-whatsapp"/></svg>(24) 99224-8899</a>
+      <a href="https://www.instagram.com/corsarioscode"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-instagram"/></svg>@corsarioscode</a>
+      <a href="https://projeto-saas-44z9.onrender.com/login/">Entrar no GestCor</a>
+      <a href="https://projeto-saas-44z9.onrender.com/termos/">Termos de uso</a>
+      <a href="https://projeto-saas-44z9.onrender.com/privacidade/">Privacidade</a>
+    </nav>
+  </div>
+  <p class="largura rodape-nota">As telas mostram uma loja de demonstração, com dados inventados.</p>
+</footer>
+
+<svg width="0" height="0" class="escondido" aria-hidden="true">
+  <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.9 2.3 1 2.5c.1.2 1.7 2.6 4.1 3.6 1.5.7 2.1.7 2.9.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><path fill="currentColor" d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4Zm5.2-9.6a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4ZM21.9 7.8c-.1-1.6-.4-3-1.6-4.1-1.1-1.2-2.5-1.5-4.1-1.6-1.6-.1-6.6-.1-8.3 0-1.6.1-3 .4-4.1 1.6C2.6 4.8 2.2 6.2 2.1 7.8c-.1 1.6-.1 6.6 0 8.3.1 1.6.4 3 1.6 4.1 1.1 1.2 2.5 1.5 4.1 1.6 1.6.1 6.6.1 8.3 0 1.6-.1 3-.4 4.1-1.6 1.2-1.1 1.5-2.5 1.6-4.1.1-1.7.1-6.6 0-8.3Zm-2.1 10.1a3.3 3.3 0 0 1-1.9 1.9c-1.3.5-4.4.4-5.9.4s-4.6.1-5.9-.4a3.3 3.3 0 0 1-1.9-1.9c-.5-1.3-.4-4.4-.4-5.9s-.1-4.6.4-5.9a3.3 3.3 0 0 1 1.9-1.9c1.3-.5 4.4-.4 5.9-.4s4.6-.1 5.9.4a3.3 3.3 0 0 1 1.9 1.9c.5 1.3.4 4.4.4 5.9s.1 4.6-.4 5.9Z"/></symbol>
+</svg>
+</body>
+</html>

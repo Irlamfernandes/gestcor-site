@@ -92,6 +92,22 @@ h3 { font-size: 1.45rem; }
 .dores-lista li { background: var(--superficie); border: 1px solid var(--linha); border-radius: var(--raio); padding: 22px; color: var(--tinta-suave); }
 .dores-lista strong { display: block; color: var(--tinta); font: 700 1.1rem var(--titulo); margin-bottom: 4px; }
 
+/* Veja funcionando (vídeo em loop, sem som; os controles deixam pausar) */
+.em-uso { padding: 40px 0 30px; }
+.em-uso-dentro { display: grid; grid-template-columns: 1fr auto; gap: 64px; align-items: center; padding: 48px;
+  border-radius: 28px; background: var(--superficie); border: 1px solid var(--linha); }
+.em-uso h2 { margin-bottom: 14px; }
+.em-uso-texto > p { color: var(--tinta-suave); margin: 0 0 22px; max-width: 34rem; }
+.passos { counter-reset: passo; list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.passos li { counter-increment: passo; display: flex; align-items: center; gap: 14px; font-weight: 600; }
+.passos li::before { content: counter(passo); flex: none; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%;
+  background: var(--destaque-claro); color: var(--destaque-texto); font: 800 1rem var(--titulo); }
+.celular-video video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 29px; background: #0b4f4a; }
+@media (max-width: 860px) {
+  .em-uso-dentro { grid-template-columns: 1fr; gap: 32px; padding: 28px 22px; }
+  .celular-video { margin-inline: auto; }
+}
+
 /* Funcionalidades */
 .funcionalidades { padding: 60px 0 90px; text-align: center; }
 .funcionalidades > .largura > h2 { margin-bottom: 30px; }

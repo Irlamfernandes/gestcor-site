@@ -120,15 +120,18 @@ h3 { font-size: 1.45rem; }
 /* Preços */
 .precos { padding: 90px 0; text-align: center; }
 .precos-sub { color: var(--tinta-suave); font-size: 1.1rem; margin: 14px auto 0; max-width: 40rem; }
-.planos { display: grid; grid-template-columns: repeat(2, minmax(0, 340px)); justify-content: center; gap: 24px; margin-top: 40px; }
+.planos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; margin-top: 44px; align-items: stretch; }
+@media (max-width: 1060px) { .planos { grid-template-columns: repeat(2, minmax(0, 340px)); justify-content: center; } }
 .plano { position: relative; display: grid; gap: 8px; justify-items: center; padding: 36px 28px; border-radius: 26px;
   background: var(--superficie); border: 2px solid var(--linha); }
 .plano-melhor { border-color: var(--marca); box-shadow: var(--sombra); }
 .plano-etiqueta { position: absolute; top: -15px; margin: 0; padding: 5px 14px; border-radius: 999px; background: var(--destaque); color: #2b1600; font-weight: 800; font-size: .85rem; }
-.plano-mensal { margin: 6px 0 0; font: 800 3.2rem/1 var(--titulo); color: var(--marca-escura); }
+.plano-mensal { margin: 6px 0 0; font: 800 2.9rem/1 var(--titulo); color: var(--marca-escura); }
 .plano-mensal .moeda { font-size: 1.3rem; vertical-align: super; margin-right: 4px; color: var(--tinta-suave); }
 .plano-mensal .por { font-size: 1.1rem; color: var(--tinta-suave); font-weight: 600; }
-.plano-total { margin: 0 0 14px; color: var(--tinta-suave); font-size: .95rem; }
+.plano-total { margin: 0; color: var(--tinta-suave); font-size: .95rem; }
+.plano-economia { margin: 0 0 14px; font-weight: 700; color: var(--marca-escura); font-size: .95rem; }
+.plano .botao { align-self: end; }
 .plano .botao { width: 100%; }
 .precos-nota { color: var(--tinta-suave); margin-top: 28px; font-size: .95rem; }
 @media (max-width: 640px) { .planos { grid-template-columns: 1fr; } }

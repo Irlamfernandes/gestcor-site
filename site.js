@@ -34,18 +34,21 @@
   const passarODia = () => {
     marcado = false;
     const olhar = innerHeight * 0.45;
-    let hora = Number(cenas[0].dataset.hora);
+    let hora = Number(cenas[0].dataset.hora); // anda sem parar: leva o sol
+    let naCena = hora; // a hora escrita na cena: é a que o topo mostra
     cenas.forEach((cena, i) => {
       const caixa = cena.getBoundingClientRect();
       const aqui = Number(cena.dataset.hora);
-      const proxima = Number(cenas[i + 1]?.dataset.hora ?? aqui + 20);
-      if (caixa.top <= olhar) hora = aqui + (proxima - aqui) * Math.min(1, (olhar - caixa.top) / caixa.height);
+      const proxima = Number(cenas[i + 1]?.dataset.hora ?? aqui);
+      if (caixa.top > olhar) return;
+      naCena = aqui;
+      hora = aqui + (proxima - aqui) * Math.min(1, (olhar - caixa.top) / caixa.height);
     });
     if (scrollY < 10) hora = Number(cenas[0].dataset.hora);
-    const minutos = Math.round(hora / 5) * 5;
-    astro.style.setProperty('--dia', (hora - 450) / 740);
+    document.querySelector('.ceu').classList.toggle('acabou', cenas.at(-1).getBoundingClientRect().bottom < olhar);
+    astro.style.setProperty('--dia', (hora - 450) / 750);
     astro.classList.toggle('lua', hora > 1085);
-    astro.querySelector('b').textContent = `${Math.floor(minutos / 60)}:${String(minutos % 60).padStart(2, '0')}`;
+    astro.querySelector('b').textContent = `São ${Math.floor(naCena / 60)}:${String(naCena % 60).padStart(2, '0')} na loja`;
   };
   const agendar = () => { if (!marcado) { marcado = true; requestAnimationFrame(passarODia); } };
   addEventListener('scroll', agendar, { passive: true });
@@ -209,12 +212,12 @@
     linha.style.setProperty('--barra', `${linha.dataset.barra}%`);
     linha.style.setProperty('--inicio', `${linha.dataset.inicio}%`);
   });
-  const quandoAparecer = new IntersectionObserver(([entrada]) => {
-    if (!entrada.isIntersecting) return;
-    $('resultado').classList.add('toca');
-    quandoAparecer.disconnect();
-  }, { threshold: 0.3 });
-  quandoAparecer.observe($('resultado'));
+  // As barras crescem e a porta baixa quando aparecem, uma vez só.
+  const quandoAparecer = new IntersectionObserver((entradas) => entradas.filter((e) => e.isIntersecting).forEach(({ target }) => {
+    target.classList.add('toca');
+    quandoAparecer.unobserve(target);
+  }), { threshold: 0.3 });
+  ['resultado', 'fachada'].forEach((id) => quandoAparecer.observe($(id)));
 
   /* ---- Vídeo: toca quando aparece e para quando sai; se a pessoa pausar, fica pausado ---- */
   let saiu = false;

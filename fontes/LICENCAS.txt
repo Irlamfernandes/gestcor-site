@@ -6,3 +6,4 @@ usar, hospedar e distribuir junto com software, inclusive comercial.
 - Bricolage Grotesque — Mathieu Triay — https://github.com/ateliertriay/bricolage
 
 Arquivos: subconjunto latino em woff2, baixados de fonts.gstatic.com (versão v9 de ambas).
+- Caveat — Impallari Type — https://github.com/googlefonts/caveat (a letra de mão do caderno; subconjunto latino)

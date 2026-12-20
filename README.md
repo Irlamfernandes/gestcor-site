@@ -1,12 +1,13 @@
 # GestCor · site de apresentação
 
 Página única que apresenta o [GestCor](https://projeto-saas-44z9.onrender.com/login/), sistema de vendas, estoque e
-caderneta da CorsariosCode. HTML e CSS puros, sem build e sem JavaScript.
+caderneta da CorsariosCode. HTML, CSS e JavaScript puros, sem build.
 
 - `index.html`: o conteúdo (funcionalidades, preços, dúvidas, contato).
 - `estilos.css`: o visual, com as cores e fontes do sistema.
-- `img/`: telas de uma loja de demonstração (dados inventados), logo e a imagem de compartilhamento.
-- `fontes/`: Bricolage Grotesque e Figtree (SIL Open Font License, ver `fontes/LICENCAS.txt`).
+- `site.js`: as demonstrações da página (nada sai do navegador de quem visita).
+- `img/` e `video/`: telas de uma loja de demonstração (dados inventados), logo e a imagem de compartilhamento.
+- `fontes/`: Bricolage Grotesque, Figtree e Caveat (SIL Open Font License, ver `fontes/LICENCAS.txt`).
 - `vercel.json`: cabeçalhos de segurança e cache.
 
 ## Publicar
